@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>添加微信</title>
+    <script>
+        window.onload = function() {
+            // 替换成你的weixin链接
+            window.location.href = "weixin://dl/add?contact=EPvAn5qTYDTwuVGtin2CHlQ";
+            // 防止跳转失败，给用户备用提示
+            setTimeout(function() {
+                document.body.innerHTML = `
+                    <p>如果没有自动跳转，请点击下方按钮添加微信：</p>
+                    <a href="weixin://dl/add?contact=EPvAn5qTYDTwuVGtin2CHlQ" style="display:inline-block;padding:10px 20px;background:#07c160;color:#fff;border-radius:4px;text-decoration:none;">一键添加微信</a>
+                `;
+            }, 1000);
+        }
+    </script>
+</head>
+<body>
+    <p>正在跳转到添加好友界面...</p>
+</body>
+</html>
